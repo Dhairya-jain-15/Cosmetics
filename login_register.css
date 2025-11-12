@@ -1,0 +1,105 @@
+*{
+    box-sizing: border-box;
+    overflow: hidden;
+}
+html{
+     /* background-color: rgb(123 94 33); */
+background-image: linear-gradient(315deg, rgb(132, 91, 2) 0%, rgb(123 94 33) 74%);
+}
+main{
+    padding: 7% 10% 10% 10%;
+    place-items:anchor-center;
+}
+
+#register-form{
+    background-color:rgb(255, 255, 255);
+    text-align: center;
+    width: 40%;
+    min-height: 450px;
+    border: 1px solid black;
+    padding: 10px;
+    /* border-radius: 30px; */
+}
+#register-form h2{
+    font-size: 40px;
+}
+#register-form input{
+    padding: 15px;
+    border-radius: 10px;
+    margin: 5px;
+    font-size: 17px;
+    width: 70%;
+}
+#register-form select{
+    cursor: pointer;
+    background-color: white;
+    width: 70%;
+    border-radius: 10px;
+    font-size: 20px;
+    border: 1px solid black;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    padding: 5px;
+}
+
+#register-form button{
+    cursor: pointer;
+    background-color: white;
+    width: 30%;
+    font-size: 20px;
+    border: 1px solid black;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 10px;
+    /* border-radius: 10px; */
+
+}
+#register-form button:hover{
+    border: 1px solid black;
+    background-color: bisque;
+    cursor: pointer;
+    transition: ease-in-out 0.5s;
+}
+
+
+#login-form{
+    background-color:rgb(255, 255, 255);
+    text-align: center;
+    width: 40%;
+    min-height: 450px;
+    border: 1px solid black;
+    padding: 10px;
+    margin-top: 80px;
+}
+#login-form h2{
+    font-size: 40px;
+}
+#login-form input{
+    padding: 15px;
+    border-radius: 10px;
+    margin: 5px;
+    font-size: 17px;
+    width: 70%;
+}
+#login-form button{
+    cursor: pointer;
+    background-color: white;
+    width: 30%;
+    font-size: 20px;
+    border: 1px solid black;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+#login-form button:hover{
+    border: 1px solid black;
+    background-color: bisque;
+    cursor: pointer;
+    transition: ease-in-out 0.5s;
+}
+.form-box {
+    display: none;
+}
+.form-box.active{
+    display: block;
+}
